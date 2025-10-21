@@ -1,0 +1,6 @@
+@StringAnalysis.API_HostAddress = http://localhost:5195
+
+GET {{StringAnalysis.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

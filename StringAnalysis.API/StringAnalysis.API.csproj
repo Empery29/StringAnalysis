@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+	  <AllowUntrustedCertificate>True</AllowUntrustedCertificate>
+    <ImplicitUsings>enable</ImplicitUsings>
+	  <AllowUntrustedCertificate>True</AllowUntrustedCertificate>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+</Project>
