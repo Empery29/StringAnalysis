@@ -8,8 +8,8 @@ using StringAnalysis.API.Services;
 
 namespace StringAnalysis.API.Controllers
 {
-    [Route("api/[controller]")]
     [ApiController]
+    [Route("strings")]
     public class StringsController : ControllerBase
     {
             private readonly StringAnalysisService _analyzer;
